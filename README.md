@@ -1,1 +1,1 @@
-# MatePost_figma
+# MatePost
